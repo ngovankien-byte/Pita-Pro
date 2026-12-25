@@ -1,0 +1,17 @@
+PITA PRO — HƯỚNG DẪN CHẠY TRÊN iPHONE / iPAD
+
+Gói này là Web App/PWA, không phải file IPA. Có thể mở bằng Safari và thêm biểu tượng ra màn hình chính.
+
+CÁCH ĐƯA LÊN INTERNET (CẦN HTTPS)
+1. Giải nén toàn bộ thư mục, giữ nguyên các file cùng cấp: index.html, manifest.webmanifest, sw.js và các file icon.
+2. Đưa TOÀN BỘ nội dung thư mục lên một dịch vụ hosting tĩnh có HTTPS (ví dụ GitHub Pages hoặc Netlify).
+3. Mở đường dẫn HTTPS của website bằng Safari trên iPhone/iPad.
+4. Chạm nút Chia sẻ (hình vuông có mũi tên lên).
+5. Chọn “Thêm vào MH chính” / “Add to Home Screen”.
+6. Đặt tên PITA PRO rồi chọn Thêm. Mở ứng dụng bằng biểu tượng mới trên màn hình chính.
+
+LƯU Ý
+- Không mở index.html trực tiếp từ ứng dụng Tệp (file://); Service Worker/PWA cần website HTTPS.
+- Lần đầu cần Internet để tải ứng dụng. Sau khi tải và cache thành công, một số chức năng có thể dùng offline.
+- Dữ liệu hiện được lưu trên thiết bị/trình duyệt; không tự đồng bộ giữa iPhone và thiết bị khác. Không xóa dữ liệu Safari nếu chưa sao lưu.
+- Đây không phải ứng dụng App Store và không tạo file IPA.
